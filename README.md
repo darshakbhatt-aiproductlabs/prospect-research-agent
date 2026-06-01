@@ -2,7 +2,7 @@
 
 **Type a prospect name → get a 10-section sales-grade psychological profile in ~60 seconds.**
 
-🌐 **Live demo:** https://darshakbhatt-aiproductlabs.github.io/prospect-research-agent/
+🌐 **Live demo:** https://db-prospect-research.pages.dev/
 
 A two-agent chain built in n8n + LangChain. Agent 1 does background research (Perplexity Sonar Pro + LinkedIn scrape + Google search). Agent 2 turns research into a structured psychological sales profile and emails it.
 
@@ -88,4 +88,4 @@ MIT — fork, modify, ship.
 
 ---
 
-Built by [Darshak Bhatt](https://darshakbhatt-aiproductlabs.github.io/portfolio/).
+Built by [Darshak Bhatt](https://darshakbhatt-portfolio.pages.dev/).
